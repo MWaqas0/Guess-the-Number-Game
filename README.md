@@ -1,2 +1,17 @@
-# Guess-the-Number-Game
-Just built a fun mini project — ‘Guess the Number’ game in Python! 🎯 A simple yet engaging way to sharpen logic and coding skills.
+ import random
+n = random.randrange(1,10)
+guess = int(input('Enter any number:'))
+
+while n!= guess:
+    if guess < n:
+        print('too low')
+        guess = int(input('Enter number again :'))
+
+    elif guess > n:
+      print('too high!')
+      guess = int(input('Enter again number:'))
+
+    else:
+         break
+
+print('you guessed right!! ')     
